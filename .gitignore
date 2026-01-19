@@ -19,10 +19,8 @@ DerivedData
 *.ipa
 *.xcuserstate
 
-# Swift Package Manager
 .build/
 
-# LocalScribe Specific (Don't upload your test recordings)
 *.m4a
 *.wav
 *.mp3
