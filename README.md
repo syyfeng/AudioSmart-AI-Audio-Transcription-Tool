@@ -1,4 +1,4 @@
-# AudioSmart - AI Transcriptor
+# AudioSmart - AI
 
 **A privacy-first, offline audio intelligence dashboard for macOS.**
 
